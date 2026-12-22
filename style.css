@@ -118,3 +118,12 @@ footer.site{margin-top:4rem;padding:1.4rem 0 2.5rem;border-top:1px solid var(--r
 @media(max-width:40rem){.wrap{padding:1.4rem 1rem 0}header.bar{padding:.7rem 1rem}.readings-toc{columns:1}
 .lineage-grid>div{overflow-x:auto}.specimen{padding:1.2rem 1rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.notice{border-left:3px solid #B98A2E;padding:.4rem .8rem;margin:.8rem 0;font-size:.92rem}
+.article-body img.fig{max-width:100%;height:auto}
+.article-body img.glyph{max-height:5em;vertical-align:middle}
+.article-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.article-body td,.article-body th{padding:.15rem .5rem;vertical-align:top}
+.article-body math[display=block]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.article-body .footnotes{font-size:.9rem}
+.article-body h2,.article-body h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
